@@ -84,17 +84,6 @@ MFA-gated role, one hour ceiling, session tags, guardrail checks, 16 tests.
 
 ---
 
-## On GitHub
-
-<table>
-<tr>
-<td valign="top"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rohitcode1&theme=default" alt="Rohit Kumar's GitHub profile summary" width="460" /></td>
-<td valign="top"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Rohitcode1&theme=default" alt="Top languages by commit" width="240" /></td>
-</tr>
-</table>
-
----
-
 ## Elsewhere
 
 - Portfolio: [files.instinct.com/ghaxulj15v9e](https://files.instinct.com/ghaxulj15v9e-rohit-kumar-iam-engineer-on-okta)
