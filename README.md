@@ -25,7 +25,7 @@ Okta administration &nbsp;·&nbsp; SSO and MFA &nbsp;·&nbsp; privileged access 
 
 ## What I do
 
-IAM engineer at Cognizant, 1.7 years in. My work is keeping access correct: the
+IAM engineer at Cognizant, one year and eight months in. My work is keeping access correct: the
 right people in, everyone else out, and evidence behind every change when an
 auditor asks.
 
