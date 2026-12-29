@@ -54,7 +54,7 @@ Joiner, mover and leaver changes applied to Okta from an HR file.
 
 `Python` `Okta API`
 
-Dry run, JSON audit trail, sessions ended before deactivation, 10 tests.
+Dry run, JSON audit trail, sessions ended before deactivation, 12 tests.
 
 </td>
 <td width="33%" valign="top">
